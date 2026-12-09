@@ -1,0 +1,76 @@
+{
+ "name": "Ascensão — O Herdeiro das Sombras",
+ "short_name": "Ascensão",
+ "description": "RPG de ação 2D de fantasia sombria: extraia sombras, enfrente chefes e escale a Torre Infinita.",
+ "id": "/jogo.html",
+ "start_url": "./jogo.html",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#06070d",
+ "theme_color": "#06070d",
+ "lang": "pt-BR",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "img/shots/01-cidade-vhalor.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Cidade de Vhalor"
+  },
+  {
+   "src": "img/shots/03-torre-infinita.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Torre Infinita"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Continuar jogo",
+   "short_name": "Jogar",
+   "url": "./jogo.html",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

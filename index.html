@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ascensão — O Herdeiro das Sombras</title>
+<meta name="theme-color" content="#06070d">
+<meta name="description" content="RPG de ação 2D de fantasia sombria. Extraia sombras, enfrente chefes épicos e escale a Torre Infinita. Jogue grátis no navegador ou instale como app.">
+<meta property="og:title" content="Ascensão — O Herdeiro das Sombras"><meta property="og:description" content="RPG de ação 2D de fantasia sombria. Jogue grátis no navegador ou instale como app."><meta property="og:image" content="img/banner.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
+<style>
+:root{--bg:#06030f;--ink:#ece6ff;--mute:#9a8fc0;--gold:#ffd36b;--vio:#8a4cff;--card:#120a26;--line:#2a1a55}
+*{box-sizing:border-box}html{color-scheme:dark}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.55 'Rajdhani',system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.hero{margin:0 -16px;aspect-ratio:16/9;max-height:78vh;width:calc(100% + 32px);background:#000 url(img/banner.png) center top/cover no-repeat}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding:22px 0 6px}
+.btn{font:700 18px 'Rajdhani',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#2a1000;background:linear-gradient(180deg,#ffe08a,#ffa63a);padding:14px 30px;border-radius:6px;border:0;cursor:pointer;box-shadow:0 0 24px rgba(255,170,60,.55)}
+.btn.s{color:var(--ink);background:#1a0f40;border:1px solid var(--vio);box-shadow:0 0 18px rgba(140,80,255,.4)}
+main{max-width:980px;margin:0 auto;padding:8px 0 48px}
+h2{font:900 28px 'Cinzel',Georgia,serif;color:var(--gold);letter-spacing:.06em;margin:40px 0 12px;text-wrap:balance}
+p{max-width:70ch;color:#d8d0f2}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}.f b{display:block;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;font-size:15px;margin-bottom:4px}.f span{color:var(--mute);font-size:16px}
+.sh{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}.sh img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin:8px 0}summary{cursor:pointer;font-weight:700;color:var(--gold)}
+kbd{background:#1a0f40;border:1px solid var(--line);border-radius:4px;padding:1px 7px;font:700 14px system-ui}
+footer{text-align:center;color:var(--mute);padding:24px 0 40px;font-size:14px}
+</style>
+</head>
+<body>
+<header class="hero" role="img" aria-label="Ascensão — O Herdeiro das Sombras"></header>
+<div class="cta">
+ <a class="btn" href="jogo.html">▶ Jogar agora</a>
+ <button class="btn s" id="inst" type="button">⬇ Instalar app</button>
+</div>
+<main>
+<h2>Das ruínas, só um sobreviveu</h2>
+<p>Marcado pelo Sistema, você é o Herdeiro das Sombras. Suba de rank na guilda de Vhalor, extraia sombras dos inimigos derrotados e forme seu exército. Enfrente chefes épicos, repele invasões de portais, sobreviva ao eclipse e escale a Torre dos Mil Degraus, onde cada andar é sorteado.</p>
+<div class="g" style="margin-top:18px">
+ <div class="f"><b>Combate de ação</b><span>Ataque carregado, esquiva e 8 habilidades com poses próprias.</span></div>
+ <div class="f"><b>Exército de sombras</b><span>Extraia, evolua e comande sombras com raridades e habilidades.</span></div>
+ <div class="f"><b>10 dungeons</b><span>Puzzles de espelhos, armadilhas de ritmo, fugas e chefes com modelo exclusivo.</span></div>
+ <div class="f"><b>Torre Infinita</b><span>Andares sorteados e guardião a cada 10. Ótima para treinar nível.</span></div>
+ <div class="f"><b>Mundo vivo</b><span>Invasão de portais, eclipse e mercador itinerante com itens raros.</span></div>
+ <div class="f"><b>Qualquer tela</b><span>Teclado, toque no celular e controle Xbox/PlayStation. Funciona offline.</span></div>
+</div>
+<h2>Capturas de tela</h2>
+<div class="sh"><img src="img/shots/01-cidade-vhalor.png" alt="Cidade de Vhalor" loading="lazy"><img src="img/shots/03-torre-infinita.png" alt="Torre Infinita" loading="lazy"><img src="img/shots/02-invasao-de-portais.png" alt="Invasão de portais" loading="lazy"><img src="img/shots/04-puzzle-de-espelhos.png" alt="Puzzle de espelhos" loading="lazy"></div>
+<h2>Controles</h2>
+<p><kbd>WASD</kbd> mover · <kbd>J</kbd>/<kbd>Espaço</kbd>/clique atacar · <kbd>K</kbd> esquivar · <kbd>1</kbd>–<kbd>8</kbd> habilidades · <kbd>E</kbd> interagir · <kbd>R</kbd>/<kbd>F</kbd> poções · <kbd>Tab</kbd> menu. No celular há controles de toque; com controle conectado, os botões aparecem na tela.</p>
+<h2>Instalar como app</h2>
+<details><summary>Android / Chrome / Edge / computador</summary><p>Toque em “Instalar app” (ou no ícone de instalar na barra de endereço). O atalho com o ícone do jogo é criado na tela inicial ou no menu Iniciar.</p></details>
+<details id="ios"><summary>iPhone / iPad (Safari)</summary><p>Toque em Compartilhar e depois em “Adicionar à Tela de Início”. O jogo abre em tela cheia, com o ícone.</p></details>
+</main>
+<footer>Ascensão — O Herdeiro das Sombras · o progresso fica salvo neste aparelho</footer>
+<script>
+if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});
+var dp=null,b=document.getElementById('inst');
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;});
+addEventListener('appinstalled',function(){b.hidden=true;});
+if(matchMedia('(display-mode: standalone)').matches)b.hidden=true;
+b.onclick=function(){if(dp){dp.prompt();dp.userChoice.finally(function(){dp=null;});}else{var d=document.getElementById('ios');d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});}};
+</script>
+</body></html>
