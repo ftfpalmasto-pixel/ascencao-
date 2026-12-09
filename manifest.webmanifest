@@ -20,25 +20,25 @@
  ],
  "icons": [
   {
-   "src": "icons/icon-192.png",
+   "src": "icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icons/icon-512.png",
+   "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icons/icon-maskable-192.png",
+   "src": "icon-maskable-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "maskable"
   },
   {
-   "src": "icons/icon-maskable-512.png",
+   "src": "icon-maskable-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
@@ -46,14 +46,14 @@
  ],
  "screenshots": [
   {
-   "src": "img/shots/01-cidade-vhalor.png",
+   "src": "01-cidade-vhalor.png",
    "sizes": "1280x720",
    "type": "image/png",
    "form_factor": "wide",
    "label": "Cidade de Vhalor"
   },
   {
-   "src": "img/shots/03-torre-infinita.png",
+   "src": "03-torre-infinita.png",
    "sizes": "1280x720",
    "type": "image/png",
    "form_factor": "wide",
@@ -67,7 +67,7 @@
    "url": "./jogo.html",
    "icons": [
     {
-     "src": "icons/icon-192.png",
+     "src": "icon-192.png",
      "sizes": "192x192"
     }
    ]
